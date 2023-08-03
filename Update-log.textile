@@ -8,43 +8,48 @@
 +更新内容
 !特殊
 
-[suu](private) 2023-4-23 Magisk 26.1(26101)
+[suu] (private) 2023-4-23 Magisk 26.1(26101)
 +技术性验证
 +bug检验
 +suu命令支持
 
-[suu](public) 2023-4-30 Magisk 26.1(26101)
+[suu] (public) 2023-4-30 Magisk 26.1(26101)
 +初版release
 +suu命令支持
 +/system分区读写尝试(failed)
 
-[suu](private) 2023-5-4 Magisk 24.3(24300)
+[suu] (private) 2023-5-4 Magisk 24.3(24300)
 +技术性验证
 +bug检验
 +libsuu修复
 
-[suu](public) 2023-5-7 Magisk 24.3(24300)
+[suu] (public) 2023-5-7 Magisk 24.3(24300)
 +初版release
 +suu命令支持
 +/system分区读写尝试(failed)
 
-[suu](public) 2023-7-19 Magisk Delta 25.2(25210)
+[suu] (public) 2023-7-19 Magisk Delta 25.2(25210)
 +作者 PeterTea5822
 !感谢!
 
-[02su](private) 2023-7-28 Magisk 26.1(26101)
+[02su] (private) 2023-7-28 Magisk 26.1(26101)
 +bug检验
 +02su初步支持
 
-[suu](public) 2023-7-29 Magisk 26.1(26104)
+[suu] (public) 2023-7-29 Magisk 26.1(26104)
 +libsuu修复
 +/system分区读写支持
 +修复magisk授权几率卡死bug(原因是我自己不小心改了个文件别骂了别骂了)
 
-[timesu](private) 2023-7-30 Magisk 26.1(26104)
+[timesu] (private) 2023-7-30 Magisk 26.1(26104)
 +timesu初步支持
 
-[timesu](public) 2023-8-1 Magisk 26.1(26104)
+[timesu] (public) 2023-8-1 Magisk 26.1(26104)
 +初版release
 +timesu命令支持
++/system分区读写尝试(状态未知，请自行尝试)
+
+[02su] (public) 2023-8-3 Magisk 26.1(26104)
++初版release
++02su命令支持
 +/system分区读写尝试(状态未知，请自行尝试)
