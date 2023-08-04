@@ -1,1 +1,1 @@
-[Why 'suu'?](https://github.com/4accccc/vivo-Magisk-suu/wiki/Why-'suu'%3F)
+[Why 'suu'?/为什么要用'suu'](https://github.com/4accccc/vivo-Magisk-suu/wiki/Why-'suu'%3F)
