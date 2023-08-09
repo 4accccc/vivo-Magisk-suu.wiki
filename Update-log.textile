@@ -4,7 +4,7 @@
 感谢前辈们的付出！
 
 格式如下
-[授权指令](是否公开发布) yyyy-mm-dd Magisk 版本(版本号)
+[授权指令] (是否公开发布) yyyy-mm-dd Magisk 版本(版本号)
 +更新内容
 !特殊
 
@@ -53,3 +53,7 @@
 +初版release
 +02su命令支持
 +/system分区读写尝试(状态未知，请自行尝试)
+
+[suu] (public) 2023-8-9 Magisk Delta 26.1(26105)
++delta初版release
++suu命令支持
