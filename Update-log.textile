@@ -61,6 +61,7 @@
 [suu] (private) 2023-8-10 Magisk Alpha 24.1(24101)
 +技术性验证
 +bug检验
++libsuu修复
 +suu命令初步支持
 !forked from: https://github.com/CrackerCat/magisk-alpha
 
