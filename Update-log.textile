@@ -58,13 +58,13 @@
 +delta初版release
 +suu命令支持
 
-[suu](private) 2023-8-10 Magisk Alpha 24.1(24101)
+[suu] (private) 2023-8-10 Magisk Alpha 24.1(24101)
 +技术性验证
 +bug检验
 +suu命令初步支持
 !forked from: https://github.com/CrackerCat/magisk-alpha
 
-[suu](public) 2023-8-11 Magisk Alpha 24.1(24101)
+[suu] (public) 2023-8-11 Magisk Alpha 24.1(24101)
 +alpha初版release
 +suu命令支持
 !在此也请 vvb2060 公开 Magisk Alpha 源代码，我们vivo用户也有自己的苦衷...
