@@ -68,7 +68,11 @@
 [suu] (public) 2023-8-11 Magisk Alpha 24.1(24101)
 +alpha初版release
 +suu命令支持
-!在此也请 vvb2060 如果可以 能否公开 Magisk Alpha 源代码？我们vivo用户也有自己的苦衷...
+!在此也请 vvb2060 能否v我一份 Magisk Alpha 源代码，我们vivo用户也有自己的苦衷...
 
-[suu] (public) 2023-8-30 Magisk 26.2(26201)
-+版本同步上游26.2
+_[suu] (public) 2023-8-30 Magisk 26.2(26201)
++版本同步上游26.2_
+*!Abandoned！请勿使用此版本！*
+ 
+[suu] (public) 2024-1-21 Kitsune Mask(Magisk Delta)26.4(26404)
++版本同步上游26.4
