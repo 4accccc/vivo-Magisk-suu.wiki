@@ -76,3 +76,12 @@ _[suu] (public) 2023-8-30 Magisk 26.2(26201)
  
 [suu] (public) 2024-1-21 Kitsune Mask(Magisk Delta)26.4(26404)
 +版本同步上游26.4
+
+[suu] (public) 2024-1-21 Magisk 26.4(26404)
++版本同步上游26.4
+
+[suu] (public) 2024-2-5 Magisk 27.0(27001)
++版本同步上游27.0
+
+[suu] (public) 2024-2-5 Kitsune Mask 27.0(27001)
++版本同步上游27.0
