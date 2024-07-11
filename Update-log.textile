@@ -86,8 +86,11 @@ _[suu] (public) 2023-8-30 Magisk 26.2(26201)
 [suu] (public) 2024-2-5 Kitsune Mask 27.0(27001)
 +版本同步上游27.0
 
-[suu](semiprivate) 2024-6-16 Kitsune Mask Lite 26.4(26404)
+[suu] (semiprivate) 2024-6-16 Kitsune Mask Lite 26.4(26404)
 !此版本不会上传至云盘，只有github能下载！类似MagiskLite，此版本无zygisk以及默认强制打开sulist白名单功能，普通用户不要使用！
 
-[suu](public) 2024-6-16 Kitsune Mask Lite 27.0(27001)
+[suu] (public) 2024-6-16 Kitsune Mask Lite 27.0(27001)
++同步最新Kitsune Mask版本
+
+[suu] (public) 2024-7-11 Kitsune Mask Lite 27.0(27001)
 +同步最新Kitsune Mask版本
