@@ -4,7 +4,7 @@ The 'su' file is inaccessable even you set it to 777.**(THE MAGISK APP ITSELF CA
 
 _but you can still use 'magisk su' command to get root access.That's weird, huh?_
 
-Well. Unfortunately, vivo had done some **"MAGICAL"** restrictions inside their official ROMs _(even the official debug build roms can't execute 'su' directly ,WTF vivo!)_ ,you can't execute **ANYTHING WHICH NAME IS 'su'** directly.
+Well. Unfortunately, vivo had done some **"MAGICAL"** restrictions inside their official ROMs _(even the official debug build roms can't execute 'su' directly ,WTF vivo!)_ ,you can't execute **ANYTHING WHICH IS NAMED 'su'** directly.
 
 But actually you can bypass those restrictions by simply rename 'su' to 'suu' and enjoy root access XD
 
