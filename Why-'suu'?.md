@@ -6,7 +6,7 @@ _but you can still use 'magisk su' command to get root access.That's weird, huh?
 
 Well. Unfortunately, vivo had done some **"MAGICAL"** restrictions inside their official ROMs _(even the official debug build roms can't execute 'su' directly ,WTF vivo!)_ ,you can't execute **ANYTHING WHICH NAME IS 'su'** directly.
 
-But you can acturally rename 'su' to 'suu' to bypass those restrictions and enjoy root access XD
+But actually you can bypass those restrictions by simply rename 'su' to 'suu' and enjoy root access XD
 
 (tested on my own vivo device)
 
