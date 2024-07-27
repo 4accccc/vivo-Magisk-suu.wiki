@@ -1,4 +1,4 @@
-(NOTICE for English Users: Using tools like Google Translate for translating this article may lead to inaccuracies.)  
+**(NOTICE for English Users: Using tools like Google Translate for translating this article may lead to inaccuracies.)**  
 
 Q:为什么有suu版本的面具，suu版本的面具真的是残血root吗？
 
