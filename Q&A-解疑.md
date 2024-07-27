@@ -1,3 +1,5 @@
+(NOTICE for English Users: Using tools like Google Translate for translating this article may lead to inaccuracies.)  
+
 Q:为什么有suu版本的面具，suu版本的面具真的是残血root吗？
 
 A:由于vivo**禁止用户执行su命令**，我们只能将su命令重命名为**suu**或者其它名字来规避这个限制。  
