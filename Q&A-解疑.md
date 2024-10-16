@@ -41,7 +41,7 @@ A:此问题常见于vivo联发科机型，在Android系统下无法**读写**boo
 <br/></br>
 Q:为什么我刷了GSI后手机不能触屏了? 
 
-A:解决方法见:[issue #17](https://github.com/4accccc/vivo-Magisk-suu/issues/17)
+A:解决方法见:[issue #17](https://github.com/4accccc/vivo-Magisk-suu/issues/17#issuecomment-2314446363)
 <br/></br>
 
 <br/></br>
