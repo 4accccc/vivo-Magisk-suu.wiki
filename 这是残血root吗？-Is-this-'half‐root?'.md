@@ -1,3 +1,6 @@
+_(For foreign readers:Use Google Translate.It's good enough.)_  
+_(remnant blood root/residual root/low-blood root → half-root, millet mobile → Xiaomi Phones)_  
+
 关于残血root，我其实并**不理解**为什么suu面具就是所谓的残血root  
 
 suu版本的面具和官方版本的面具只有超级用户二进制文件(即su)名字不同而已，其它功能**只要是官方magisk支持的我们也支持**  
