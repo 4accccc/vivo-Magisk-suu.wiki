@@ -1,11 +1,8 @@
 **(NOTICE for English Users: Using tools like Google Translate for translating this article may lead to inaccuracies.)**  
 
-Q:为什么有suu版本的面具，suu版本的面具真的是残血root吗？
+Q:为什么有suu版本的面具？
 
 A:由于vivo**禁止用户执行su命令**，我们只能将su命令重命名为**suu**或者其它名字来规避这个限制。  
-关于残血root，我其实并不理解为什么suu面具就是所谓的残血root  
-suu版本的面具和官方版本的面具只有超级用户二进制文件(即su)名字不同而已，其它功能**只要是官方magisk支持的我们也支持**  
-某些软件不能获取到root是因为**这些软件仍然试图使用su命令而不是suu命令获得超级用户权限**
 <br/></br>
 
 <br/></br>
