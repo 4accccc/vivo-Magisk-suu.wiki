@@ -92,5 +92,17 @@ _[suu] (public) 2023-8-30 Magisk 26.2(26201)
 [suu] (public) 2024-6-16 Kitsune Mask Lite 27.0(27001)
 +同步最新Kitsune Mask版本
 
-[suu] (public) 2024-7-11 Kitsune Mask Lite 27.0(27001)
+[suu] (public) 2024-7-11 Kitsune Mask 27.0(27001)
 +同步最新Kitsune Mask版本
+
+[suu] (private) 2024-10-12 Magisk 28.0(28000)
+!被酷安私信问候过了，单纯不想发而已
+
+[suu] (reversed) 2024-11-30 Magisk 28.0(28001)
++同步上游最新commit(b32d7bf)
+#不想管了，大学事一堆，辛苦一天回宿舍发现酷安私信全是催更的
+#幸好酷安有人发了个debug版的28000，催更的人少了很多
+!严重BUG，已撤包。
+
+[suu] (public) 2024-12-01 Magisk 28.0-fixv1(28001)
++修复无法patch ramdisk的bug。
