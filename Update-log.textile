@@ -106,3 +106,6 @@ _[suu] (public) 2023-8-30 Magisk 26.2(26201)
 
 [suu] (public) 2024-12-01 Magisk 28.0-fixv1(28001)
 +修复无法patch ramdisk的bug。
+
+[suu] (public) 2024-12-09 Magisk 28.1(28101)
++同步上游最新大版本28.1
