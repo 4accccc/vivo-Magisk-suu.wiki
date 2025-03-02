@@ -1,6 +1,6 @@
 This solution was provided by [1q23lyc45](https://github.com/1q23lyc45) in [issue #17](https://github.com/4accccc/vivo-Magisk-suu/issues/17).
 
-## This solution works on GSI, but not on sGSI. You should use Kitsune Mask or Magisk Alpha(both su and suu are ok, TJW's Magisk is not tested yet)
+It works on GSI, but not on sGSI. You should use Kitsune Mask or Magisk Alpha(both su and suu are ok, TJW's Magisk is not tested yet)
 
 [Empty module.zip](https://github.com/user-attachments/files/16777559/default.zip)
 
