@@ -2,7 +2,7 @@
   
 4accccc @ 2025/6/10 13:46 UTC+8  
   
-IMPORTANT NOTE: I**(@4accccc)** have no passion for this anymore.**@Winkmoon** will take my place.  
+IMPORTANT NOTE: I**(@4accccc)** have no passion for this project anymore.**@Winkmoon** will take my place.  
 my last notes:  
 ```
 暂退Android开发，原因有四  
