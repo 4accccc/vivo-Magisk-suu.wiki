@@ -104,15 +104,15 @@ _[suu] (public) 2023-8-30 Magisk 26.2(26201)
 #幸好酷安有人发了个debug版的28000，催更的人少了很多
 !严重BUG，已撤包。
 
-[suu] (public) 2024-12-01 Magisk 28.0-fixv1(28001)
+[suu] (public) 2024-12-1 Magisk 28.0-fixv1(28001)
 +修复无法patch ramdisk的bug。
 
-[suu] (public) 2024-12-09 Magisk 28.1(28101)
+[suu] (public) 2024-12-9 Magisk 28.1(28101)
 +同步上游最新大版本28.1
 
-[suu] (public) 2025-07-06 Magisk 30.1(30100)
+[suu] (public) 2025-7-6 Magisk 30.1(30100)
 +同步上游最新大版本30.1
 
-[suu] (public) 2025-08-01 Kitsune Mask 27.2(29999)
+[suu] (public) 2025-8-1 Kitsune Mask 27.2(29999)
 !感谢1q23lyc45做出的贡献！
 +同步狐狸面具复活版最新commit
