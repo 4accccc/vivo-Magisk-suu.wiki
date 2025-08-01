@@ -112,3 +112,7 @@ _[suu] (public) 2023-8-30 Magisk 26.2(26201)
 
 [suu] (public) 2025-07-06 Magisk 30.1(30100)
 +同步上游最新大版本30.1
+
+[suu] (public) 2025-08-01 Kitsune Mask 27.2(29999)
+!感谢1q23lyc45做出的贡献！
++同步狐狸面具复活版最新commit
