@@ -1,5 +1,8 @@
 # use the sidebar to navigate through the contents.————————→  
+time for magisk suu to retire.
   
+![alt](https://github.com/4accccc/randomstuffs/blob/main/execute%20su%20with%20stock%20rom.png?raw=true)
+
 4accccc @ 2025/6/10 13:46 (UTC+8)  
   
 IMPORTANT NOTE: I**(@4accccc)** have no passion for this project anymore.**@Winkmoon** and **@trlefi** will take my place.  
