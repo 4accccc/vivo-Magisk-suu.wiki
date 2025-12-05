@@ -1,7 +1,7 @@
 # use the sidebar to navigate through the contents.————————→  
 time for magisk suu to retire.
   
-![alt](https://github.com/4accccc/randomstuffs/blob/main/execute%20su%20directly.png?raw=true)
+![alt](https://github.com/4accccc/randomstuffs/blob/main/execute%20su%20directly.jpeg?raw=true)
 
 4accccc @ 2025/6/10 13:46 (UTC+8)  
   
